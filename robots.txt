@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://esyrium12.github.io/sellara-descargas/sitemap.xml
